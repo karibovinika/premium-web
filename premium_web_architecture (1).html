@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Premium Web Architecture</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Fira+GO:wght@300;400;700;900&display=swap"
+rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Fira GO',sans-serif;
+background:#000;
+color:white;
+overflow-x:hidden;
+transition:.3s;
+}
+
+body.light{
+background:#f4f4f4;
+color:#111;
+}
+
+header{
+transition:.3s;
+}
+
+body.light header{
+background:white;
+border-bottom:1px solid rgba(0,0,0,.1);
+}
+
+.glass{
+
+background:
+rgba(255,255,255,.05);
+
+backdrop-filter:
+blur(14px);
+
+border:
+1px solid rgba(255,255,255,.12);
+
+transition:
+all .3s;
+
+}
+
+.glass:hover{
+
+transform:
+translateY(-6px);
+
+box-shadow:
+0 0 50px rgba(255,255,255,.08);
+
+}
+
+body.light .glass{
+
+background:white;
+
+color:black;
+
+border:
+2px solid rgba(0,0,0,.12);
+
+box-shadow:
+0 10px 30px rgba(0,0,0,.05);
+
+}
+
+body.light input,
+body.light textarea{
+
+background:white;
+
+color:black;
+
+border:
+2px solid rgba(0,0,0,.15);
+
+}
+
+body.light .bg-white\/10{
+
+background:#ececec!important;
+
+border:
+2px solid rgba(0,0,0,.12);
+
+}
+
+input[type=checkbox]{
+
+width:18px;
+
+height:18px;
+
+margin-right:10px;
+
+accent-color:black;
+
+}
+
+.particle{
+
+position:fixed;
+
+border-radius:999px;
+
+background:
+rgba(255,255,255,.06);
+
+animation:
+float linear infinite;
+
+pointer-events:none;
+
+}
+
+@keyframes float{
+
+from{
+transform:
+translateY(120vh);
+}
+
+to{
+transform:
+translateY(-120vh);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header
+class="
+fixed
+top-0
+w-full
+z-50
+bg-black/80
+backdrop-blur
+border-b
+border-white/10
+">
+
+<div
+class="
+max-w-7xl
+mx-auto
+p-6
+flex
+justify-between
+items-center
+">
+
+<h1
+class="
+font-black
+tracking-[0.3em]
+"
+>
+
+PREMIUM WEB
+
+</h1>
+
+<button
+onclick="toggleTheme()"
+class="
+glass
+px-5
+py-2
+rounded-full
+">
+
+Theme
+
+</button>
+
+</div>
+
+</header>
+
+<main
+class="
+max-w-7xl
+mx-auto
+pt-32
+p-6
+space-y-16
+">
+
+<section
+class="
+text-center
+py-16
+">
+
+<div
+class="
+inline-block
+glass
+rounded-full
+px-6
+py-3
+mb-8
+">
+
+🔥 პირველი ვებსაიტი — 150 ₾
+
+</div>
+
+<h2
+class="
+text-5xl
+md:text-7xl
+font-black
+mb-8
+">
+
+PREMIUM WEB
+
+<br>
+
+ARCHITECTURE
+
+</h2>
+
+<p
+class="
+text-gray-400
+max-w-2xl
+mx-auto
+">
+
+პრემიუმ ხარისხის თანამედროვე ვებსაიტები
+
+</p>
+
+</section>
+
+
+
+<section>
+
+<h2
+class="
+text-4xl
+font-black
+mb-8
+">
+
+აირჩიე პაკეტი
+
+</h2>
+
+<div
+class="
+grid
+md:grid-cols-3
+gap-8
+">
+
+<div
+class="
+glass
+rounded-3xl
+p-10
+h-full
+">
+
+<span
+class="
+border
+px-3
+py-2
+rounded-full
+text-xs
+">
+
+START
+
+</span>
+
+<h3
+class="
+text-5xl
+font-black
+mt-8
+">
+
+150 ₾
+
+</h3>
+
+<p class="mt-3 text-gray-400">
+
+პირველი ვებსაიტი
+
+</p>
+
+<ul class="mt-8 space-y-3">
+
+<li>✓ Landing Page</li>
+
+<li>✓ Responsive</li>
+
+<li>✓ SEO</li>
+
+<li>✓ ფორმა</li>
+
+</ul>
+
+</div><div
+class="
+glass
+rounded-3xl
+p-10
+h-full
+border-2
+border-white
+">
+
+<span
+class="
+bg-white
+text-black
+px-3
+py-2
+rounded-full
+text-xs
+">
+
+ყველაზე მოთხოვნადი
+
+</span>
+
+<h3
+class="
+text-5xl
+font-black
+mt-8
+">
+
+350 ₾
+
+</h3>
+
+<p class="mt-3 text-gray-400">
+
+პროფესიონალური ვებსაიტი
+
+</p>
+
+<ul class="mt-8 space-y-3">
+
+<li>✓ მრავალგვერდიანი</li>
+
+<li>✓ პრემიუმ დიზაინი</li>
+
+<li>✓ პორტფოლიო</li>
+
+<li>✓ ანიმაციები</li>
+
+</ul>
+
+</div>
+
+
+<div
+class="
+glass
+rounded-3xl
+p-10
+h-full
+">
+
+<span
+class="
+border
+px-3
+py-2
+rounded-full
+text-xs
+">
+
+BUSINESS
+
+</span>
+
+<h3
+class="
+text-5xl
+font-black
+mt-8
+">
+
+650 ₾
+
+</h3>
+
+<p class="mt-3 text-gray-400">
+
+ბიზნეს გადაწყვეტა
+
+</p>
+
+<ul class="mt-8 space-y-3">
+
+<li>✓ ონლაინ მაღაზია</li>
+
+<li>✓ ადმინისტრაცია</li>
+
+<li>✓ კატალოგი</li>
+
+<li>✓ პრემიუმ UI</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section
+class="
+glass
+rounded-3xl
+p-10
+">
+
+<h2
+class="
+text-4xl
+font-black
+mb-8
+">
+
+დამატებითი სერვისები
+
+</h2>
+
+<div
+class="
+grid
+md:grid-cols-2
+gap-5
+">
+
+<label class="flex items-center">
+<input type="checkbox">
+ლოგოს დიზაინი (+50 ₾)
+</label>
+
+<label class="flex items-center">
+<input type="checkbox">
+SEO ოპტიმიზაცია (+80 ₾)
+</label>
+
+<label class="flex items-center">
+<input type="checkbox">
+დომენის დაყენება (+60 ₾)
+</label>
+
+<label class="flex items-center">
+<input type="checkbox">
+ფორმების ინტეგრაცია (+40 ₾)
+</label>
+
+<label class="flex items-center">
+<input type="checkbox">
+სიჩქარის ოპტიმიზაცია (+70 ₾)
+</label>
+
+<label class="flex items-center">
+<input type="checkbox">
+პრიორიტეტული მხარდაჭერა (+90 ₾)
+</label>
+
+</div>
+
+</section>
+
+
+
+<section>
+
+<h2
+class="
+text-4xl
+font-black
+mb-8
+">
+
+პორტფოლიო
+
+</h2>
+
+<div
+class="
+grid
+md:grid-cols-3
+gap-8
+">
+
+<div
+class="
+glass
+rounded-3xl
+p-6
+">
+
+<div
+class="
+h-56
+rounded-2xl
+bg-gradient-to-br
+from-zinc-800
+to-black
+border
+border-white/10
+mb-5
+"></div>
+
+<h3
+class="
+text-2xl
+font-bold
+">
+
+Luxury Real Estate
+
+</h3>
+
+<p class="text-gray-400">
+
+უძრავი ქონების პრემიუმ პლატფორმა
+
+</p>
+
+</div>
+
+
+
+<div
+class="
+glass
+rounded-3xl
+p-6
+">
+
+<div
+class="
+h-56
+rounded-2xl
+bg-gradient-to-br
+from-zinc-800
+to-black
+border
+border-white/10
+mb-5
+"></div>
+
+<h3
+class="
+text-2xl
+font-bold
+">
+
+Black Studio
+
+</h3>
+
+<p class="text-gray-400">
+
+კრეატიული სააგენტოს ვებსაიტი
+
+</p>
+
+</div>
+
+
+
+<div
+class="
+glass
+rounded-3xl
+p-6
+">
+
+<div
+class="
+h-56
+rounded-2xl
+bg-gradient-to-br
+from-zinc-800
+to-black
+border
+border-white/10
+mb-5
+"></div>
+
+<h3
+class="
+text-2xl
+font-bold
+">
+
+Prime Shop
+
+</h3>
+
+<p class="text-gray-400">
+
+ონლაინ მაღაზიის დიზაინი
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+</main>
+
+<script>
+
+function toggleTheme(){
+
+document.body.classList.toggle("light");
+
+}
+
+for(let i=0;i<30;i++){
+
+let p=
+document.createElement("div");
+
+p.className=
+"particle";
+
+let s=
+Math.random()*8+2;
+
+p.style.width=
+s+"px";
+
+p.style.height=
+s+"px";
+
+p.style.left=
+Math.random()*100+"vw";
+
+p.style.animationDuration=
+(10+Math.random()*20)+"s";
+
+document.body.appendChild(p);
+
+}
+
+</script>
+
+</body>
+
+</html><!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Premium Web Architecture</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Fira+GO:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Fira GO',sans-serif;
+background:#000;
+color:white;
+transition:.3s;
+overflow-x:hidden;
+}
+
+body.light{
+background:#f5f5f5;
+color:#111;
+}
+
+.glass{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(16px);
+border:1px solid rgba(255,255,255,.12);
+transition:.3s;
+}
+
+.glass:hover{
+transform:translateY(-5px);
+}
+
+body.light .glass{
+background:white;
+color:black;
+border:2px solid rgba(0,0,0,.1);
+}
+
+body.light input,
+body.light textarea{
+background:white;
+color:black;
+border:2px solid rgba(0,0,0,.15);
+}
+
+.particle{
+position:fixed;
+border-radius:999px;
+background:rgba(255,255,255,.08);
+animation:float linear infinite;
+pointer-events:none;
+}
+
+@keyframes float{
+from{transform:translateY(120vh)}
+to{transform:translateY(-120vh)}
+}
+
+input[type=checkbox],
+input[type=radio]{
+margin-right:10px;
+accent-color:black;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur border-b border-white/10">
+
+<div class="max-w-7xl mx-auto p-6 flex justify-between">
+
+<h1 class="font-black tracking-[.3em]">
+PREMIUM WEB
+</h1>
+
+<button
+onclick="toggleTheme()"
+class="glass px-5 py-2 rounded-full">
+
+Theme
+
+</button>
+
+</div>
+
+</header>
+
+<main class="max-w-7xl mx-auto pt-32 p-6 space-y-16">
+
+<section class="text-center">
+
+<div class="glass inline-block px-6 py-3 rounded-full mb-8">
+
+🔥 პირველი ვებსაიტი — 150 ₾
+
+</div>
+
+<h2 class="text-6xl font-black mb-8">
+
+PREMIUM WEB
+
+<br>
+
+ARCHITECTURE
+
+</h2>
+
+<p class="text-gray-400">
+
+შექმენი თანამედროვე და პრემიუმ ხარისხის ვებსაიტი
+
+</p>
+
+</section>
+
+
+<section>
+
+<h2 class="text-4xl font-black mb-8">
+
+აირჩიე პაკეტი
+
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<label class="glass p-10 rounded-3xl block cursor-pointer">
+
+<input
+type="radio"
+name="package"
+value="START — 150 ₾"
+required>
+
+<h3 class="text-5xl font-black mt-6">
+
+150 ₾
+
+</h3>
+
+<p class="mt-4">
+
+პირველი ვებსაიტი
+
+</p>
+
+</label>
+
+
+<label class="glass p-10 rounded-3xl block cursor-pointer">
+
+<input
+type="radio"
+name="package"
+value="PRO — 350 ₾">
+
+<h3 class="text-5xl font-black mt-6">
+
+350 ₾
+
+</h3>
+
+<p class="mt-4">
+
+ყველაზე მოთხოვნადი
+
+</p>
+
+</label>
+
+
+<label class="glass p-10 rounded-3xl block cursor-pointer">
+
+<input
+type="radio"
+name="package"
+value="BUSINESS — 650 ₾">
+
+<h3 class="text-5xl font-black mt-6">
+
+650 ₾
+
+</h3>
+
+<p class="mt-4">
+
+ბიზნეს გადაწყვეტა
+
+</p>
+
+</label>
+
+</div>
+
+</section>
+
+
+<section class="glass p-10 rounded-3xl">
+
+<h2 class="text-4xl font-black mb-8">
+
+დამატებითი სერვისები
+
+</h2>
+
+<div class="grid md:grid-cols-2 gap-5">
+
+<label><input type="checkbox" name="services" value="ლოგო">ლოგოს დიზაინი (+50 ₾)</label>
+
+<label><input type="checkbox" name="services" value="SEO">SEO ოპტიმიზაცია (+80 ₾)</label>
+
+<label><input type="checkbox" name="services" value="დომენი">დომენის დაყენება (+60 ₾)</label>
+
+<label><input type="checkbox" name="services" value="ფორმები">ფორმების ინტეგრაცია (+40 ₾)</label>
+
+<label><input type="checkbox" name="services" value="ოპტიმიზაცია">სიჩქარის ოპტიმიზაცია (+70 ₾)</label>
+
+<label><input type="checkbox" name="services" value="მხარდაჭერა">პრიორიტეტული მხარდაჭერა (+90 ₾)</label>
+
+</div>
+
+</section>
+
+
+<section class="glass p-10 rounded-3xl">
+
+<h2 class="text-4xl font-black mb-8">
+
+დაგვიკავშირდით
+
+</h2>
+
+<form id="contactForm" class="space-y-5">
+
+<input
+name="name"
+required
+placeholder="სახელი"
+class="w-full p-4 rounded-2xl bg-transparent border border-white/20">
+
+<input
+name="email"
+type="email"
+required
+placeholder="ელ-ფოსტა"
+class="w-full p-4 rounded-2xl bg-transparent border border-white/20">
+
+<textarea
+name="idea"
+required
+placeholder="აღწერე შენი იდეა"
+class="w-full p-4 h-40 rounded-2xl bg-transparent border border-white/20">
+</textarea>
+
+<button
+class="w-full bg-white text-black py-4 rounded-2xl font-black">
+
+გაგზავნა
+
+</button>
+
+</form>
+
+</section>
+
+</main>
+
+
+<script>
+
+function toggleTheme(){
+
+document.body.classList.toggle("light");
+
+}
+
+for(let i=0;i<30;i++){
+
+let p=document.createElement("div");
+
+p.className="particle";
+
+let s=Math.random()*10+2;
+
+p.style.width=s+"px";
+
+p.style.height=s+"px";
+
+p.style.left=Math.random()*100+"vw";
+
+p.style.animationDuration=
+(10+Math.random()*20)+"s";
+
+document.body.appendChild(p);
+
+}
+
+
+document
+.getElementById("contactForm")
+
+.addEventListener(
+
+"submit",
+
+async(e)=>{
+
+e.preventDefault();
+
+const fd=new FormData();
+
+fd.append(
+"name",
+e.target.name.value
+);
+
+fd.append(
+"email",
+e.target.email.value
+);
+
+fd.append(
+"idea",
+e.target.idea.value
+);
+
+const selected=
+document.querySelector(
+'input[name="package"]:checked'
+);
+
+fd.append(
+"package",
+selected
+? selected.value
+: "არჩეული არაა"
+);
+
+const services=
+[
+...document.querySelectorAll(
+'input[name="services"]:checked'
+)
+]
+
+.map(
+v=>v.value
+)
+
+.join(", ");
+
+fd.append(
+"services",
+services
+|| "არ არის"
+);
+
+try{
+
+const res=
+await fetch(
+"https://formspree.io/f/meedkvzr",
+{
+method:"POST",
+body:fd,
+headers:{
+Accept:"application/json"
+}
+}
+);
+
+if(res.ok){
+
+alert(
+"მოთხოვნა წარმატებით გაიგზავნა"
+);
+
+e.target.reset();
+
+}else{
+
+alert(
+"შეცდომა"
+);
+
+}
+
+}catch{
+
+alert(
+"ქსელის შეცდომა"
+);
+
+}
+
+}
+
+);
+
+</script>
+
+</body>
+</html><section class="glass p-10 rounded-3xl">
+
+<h2 class="text-4xl font-black mb-3">
+დამატებითი სერვისები
+</h2>
+
+<p class="text-gray-400 mb-8">
+აირჩიე დამატებითი შესაძლებლობები — თითოეულს აქვს მოკლე აღწერა.
+</p>
+
+<div class="grid md:grid-cols-2 gap-6">
+
+
+<label class="glass p-5 rounded-2xl cursor-pointer block">
+
+<div class="flex items-start">
+
+<input
+type="checkbox"
+name="services"
+value="ლოგოს დიზაინი">
+
+<div>
+
+<div class="font-bold">
+ლოგოს დიზაინი (+50 ₾)
+</div>
+
+<div class="text-sm text-gray-400 mt-1">
+ინდივიდუალური ლოგოს შექმნა ბრენდისთვის.
+</div>
+
+</div>
+
+</div>
+
+</label>
+
+
+
+<label class="glass p-5 rounded-2xl cursor-pointer block">
+
+<div class="flex items-start">
+
+<input
+type="checkbox"
+name="services"
+value="SEO ოპტიმიზაცია">
+
+<div>
+
+<div class="font-bold">
+SEO ოპტიმიზაცია (+80 ₾)
+</div>
+
+<div class="text-sm text-gray-400 mt-1">
+საიტის მომზადება Google-ში უკეთ გამოსაჩენად.
+</div>
+
+</div>
+
+</div>
+
+</label>
+
+
+
+<label class="glass p-5 rounded-2xl cursor-pointer block">
+
+<div class="flex items-start">
+
+<input
+type="checkbox"
+name="services"
+value="დომენის დაყენება">
+
+<div>
+
+<div class="font-bold">
+დომენის დაყენება (+60 ₾)
+</div>
+
+<div class="text-sm text-gray-400 mt-1">
+საკუთარი მისამართის დაკავშირება (მაგ: yoursite.com).
+</div>
+
+</div>
+
+</div>
+
+</label>
+
+
+
+<label class="glass p-5 rounded-2xl cursor-pointer block">
+
+<div class="flex items-start">
+
+<input
+type="checkbox"
+name="services"
+value="ფორმების ინტეგრაცია">
+
+<div>
+
+<div class="font-bold">
+ფორმების ინტეგრაცია (+40 ₾)
+</div>
+
+<div class="text-sm text-gray-400 mt-1">
+შეკვეთების, განაცხადებისა და კონტაქტის ფორმების დამატება.
+</div>
+
+</div>
+
+</div>
+
+</label>
+
+
+
+<label class="glass p-5 rounded-2xl cursor-pointer block">
+
+<div class="flex items-start">
+
+<input
+type="checkbox"
+name="services"
+value="სიჩქარის ოპტიმიზაცია">
+
+<div>
+
+<div class="font-bold">
+სიჩქარის ოპტიმიზაცია (+70 ₾)
+</div>
+
+<div class="text-sm text-gray-400 mt-1">
+უფრო სწრაფი ჩატვირთვა და უკეთესი მომხმარებლის გამოცდილება.
+</div>
+
+</div>
+
+</div>
+
+</label>
+
+
+
+<label class="glass p-5 rounded-2xl cursor-pointer block">
+
+<div class="flex items-start">
+
+<input
+type="checkbox"
+name="services"
+value="პრიორიტეტული მხარდაჭერა">
+
+<div>
+
+<div class="font-bold">
+პრიორიტეტული მხარდაჭერა (+90 ₾)
+</div>
+
+<div class="text-sm text-gray-400 mt-1">
+სწრაფი პასუხები, ცვლილებები და ტექნიკური დახმარება.
+</div>
+
+</div>
+
+</div>
+
+</label>
+
+</div>
+
+</section>
